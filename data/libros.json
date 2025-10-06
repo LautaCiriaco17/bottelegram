@@ -1,0 +1,146 @@
+[
+  {
+    "titulo": "Madame Bovary - Gustave Flaubert",
+    "precio": 15000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/romantico/madame-bovary-gustave-flaubert"
+  },
+  {
+    "titulo": "Ternura - Gabriela Mistral",
+    "precio": 15000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/poesia/ternura-gabriela-mistral"
+  },
+  {
+    "titulo": "DESOLACIÓN - Gabriela Mistral",
+    "precio": 12000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/poesia/desolacion-gabriela-mistral"
+  },
+  {
+    "titulo": "Cuentos de Eva Luna",
+    "precio": 18000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/cuentos-relatos/cuentos-de-eva-luna"
+  },
+  {
+    "titulo": "El nombre de la rosa - Umberto Eco editorial Lumen",
+    "precio": 20000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/novelas/el-nombre-de-la-rosa-umberto-eco-editorial-lumen"
+  },
+  {
+    "titulo": "Elena sabe - Claudia Piñeiro clarín",
+    "precio": 15000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/politica-historia/elena-sabe-claudia-pineiro-clarin"
+  },
+  {
+    "titulo": "Más allá - Horacio Quiroga",
+    "precio": 12000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/ficcion/mas-alla-horacio-quiroga"
+  },
+  {
+    "titulo": "El amante japonés - Isabel Allende S",
+    "precio": 28000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/novelas/el-amante-japones-isabel-allende-s"
+  },
+  {
+    "titulo": "El escarabajo - Manuel Mujica Lainez",
+    "precio": 25000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/novelas/el-escarabajo-manuel-mujica-lainez"
+  },
+  {
+    "titulo": "El jardín de bronce - Gustavo Malajovich",
+    "precio": 29000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/policial/el-jardin-de-bronce-gustavo-malajovich"
+  },
+  {
+    "titulo": "Ines y la alegría - Almudena Grandes",
+    "precio": 28000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/novelas/ines-y-la-alegria-almudena-grandes"
+  },
+  {
+    "titulo": "El lector de Julio Verne - Almudena Grandes",
+    "precio": 28000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-usados/novelas/el-lector-de-julio-verne-almudena-grandes"
+  },
+  {
+    "titulo": "Ciudades fabulosas - Steve McDonald",
+    "precio": 35000.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ciudades-fabulosas-steve-mcdonald"
+  },
+  {
+    "titulo": "La reina en el palacio de las corrientes de aire - Stieg Larsson DB",
+    "precio": 28116.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/policial/la-reina-en-el-palacio-de-las-corrientes-de-aire-stieg-larsson-db"
+  },
+  {
+    "titulo": "Ramsés el hijo de la luz - Christian Jacq",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/ramses-el-hijo-de-la-luz-christian-jacq"
+  },
+  {
+    "titulo": "En busca de Tutankamon - Christian Jacq",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/en-busca-de-tutankamon-christian-jacq"
+  },
+  {
+    "titulo": "Sinuhé el egipcio - Mika Waltari",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/sinuhe-el-egipcio-mika-waltari"
+  },
+  {
+    "titulo": "Asesinato en la plaza de Anubis - Lynda S. Robinson",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/asesinato-en-la-plaza-de-anubis-lynda-s-robinson"
+  },
+  {
+    "titulo": "Rhadopis la cortesana - Naguib Mahfuz",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/rhadopis-la-cortesana-naguib-mahfuz"
+  },
+  {
+    "titulo": "La maldición de era - Naguib Mahfuz",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/la-maldicion-de-era-naguib-mahfuz"
+  },
+  {
+    "titulo": "La leyenda del desierto - Christian Jacq",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/la-leyenda-del-desierto-christian-jacq"
+  },
+  {
+    "titulo": "La piedra de Luz I - Nefer el silencioso - Christian Jacq",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/la-piedra-de-luz-i-nefer-el-silencioso-christian-jacq"
+  },
+  {
+    "titulo": "La justicia del visir - Christian Jacq",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/la-justicia-del-visir-christian-jacq"
+  },
+  {
+    "titulo": "La piedra de luz II - La mujer Sabía - Christian Jacq",
+    "precio": 11880.0,
+    "sin_stock": false,
+    "url": "https://jazzlibrosmdq.empretienda.com.ar/libros-nuevos/ficcion/la-piedra-de-luz-ii-la-mujer-sabia-christian-jacq"
+  }
+]
